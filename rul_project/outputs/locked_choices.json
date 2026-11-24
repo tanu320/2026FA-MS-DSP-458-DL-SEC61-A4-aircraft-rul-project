@@ -1,0 +1,134 @@
+{
+  "final_arch": "LSTM-last",
+  "final_spec": {
+    "architecture": "lstm",
+    "pool": "last",
+    "conv_layers": 0,
+    "features": "all"
+  },
+  "cap": 125,
+  "pooling_variant_carried_forward": "CNN-LSTM-last",
+  "best_overall_by_mean": "CNN-LSTM-last+sensors",
+  "tolerance_cycles": 0.5974360485395424,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "rules": [
+    "fewest parameters within one seed-SD of best mean validation RMSE",
+    "cap 100 only if it beats cap 125 by more than the cap-125 seed SD"
+  ],
+  "candidate_table": [
+    {
+      "model": "CNN-only",
+      "cap": 125,
+      "params": 1697,
+      "rmse_mean": 21.4587,
+      "rmse_sd": 0.3077,
+      "mae_mean": 16.8356,
+      "late_rmse_mean": 14.6799,
+      "epochs_mean": 32.3333,
+      "early_stopped": 3,
+      "n_seeds": 3
+    },
+    {
+      "model": "LSTM-last",
+      "cap": 125,
+      "params": 6561,
+      "rmse_mean": 15.764,
+      "rmse_sd": 0.5735,
+      "mae_mean": 11.8896,
+      "late_rmse_mean": 5.9944,
+      "epochs_mean": 14.3333,
+      "early_stopped": 3,
+      "n_seeds": 3
+    },
+    {
+      "model": "CNN-LSTM-last",
+      "cap": 125,
+      "params": 10145,
+      "rmse_mean": 15.8604,
+      "rmse_sd": 0.3259,
+      "mae_mean": 11.7952,
+      "late_rmse_mean": 6.1876,
+      "epochs_mean": 13.6667,
+      "early_stopped": 3,
+      "n_seeds": 3
+    },
+    {
+      "model": "CNN-LSTM-mean",
+      "cap": 125,
+      "params": 10145,
+      "rmse_mean": 18.3913,
+      "rmse_sd": 1.1992,
+      "mae_mean": 13.8522,
+      "late_rmse_mean": 8.7344,
+      "epochs_mean": 17.6667,
+      "early_stopped": 3,
+      "n_seeds": 3
+    },
+    {
+      "model": "CNN-LSTM-attention",
+      "cap": 125,
+      "params": 11233,
+      "rmse_mean": 16.0709,
+      "rmse_sd": 0.6876,
+      "mae_mean": 12.1228,
+      "late_rmse_mean": 7.477,
+      "epochs_mean": 14.6667,
+      "early_stopped": 3,
+      "n_seeds": 3
+    },
+    {
+      "model": "CNN-LSTM-last+2conv",
+      "cap": 125,
+      "params": 13249,
+      "rmse_mean": 16.2412,
+      "rmse_sd": 0.6112,
+      "mae_mean": 12.1771,
+      "late_rmse_mean": 5.7331,
+      "epochs_mean": 13.0,
+      "early_stopped": 3,
+      "n_seeds": 3
+    },
+    {
+      "model": "CNN-LSTM-last+sensors",
+      "cap": 125,
+      "params": 9953,
+      "rmse_mean": 15.2501,
+      "rmse_sd": 0.5974,
+      "mae_mean": 11.4031,
+      "late_rmse_mean": 6.5196,
+      "epochs_mean": 13.3333,
+      "early_stopped": 3,
+      "n_seeds": 3
+    }
+  ],
+  "cap_table": [
+    {
+      "model": "LSTM-last",
+      "cap": 125,
+      "params": 6561,
+      "rmse_mean": 15.764,
+      "rmse_sd": 0.5735,
+      "mae_mean": 11.8896,
+      "late_rmse_mean": 5.9944,
+      "epochs_mean": 14.3333,
+      "early_stopped": 3,
+      "n_seeds": 3
+    },
+    {
+      "model": "LSTM-last",
+      "cap": 100,
+      "params": 6561,
+      "rmse_mean": 18.85,
+      "rmse_sd": 0.3211,
+      "mae_mean": 13.8705,
+      "late_rmse_mean": 5.6575,
+      "epochs_mean": 16.3333,
+      "early_stopped": 3,
+      "n_seeds": 3
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Python and notebook runtime artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Downloaded NASA C-MAPSS data, archives, and reference PDFs
+rul_project/data/
+
+# Re-creatable binary model weights
+rul_project/outputs/checkpoints/
+
+# Local environment and editor files
+.venv/
+venv/
+.vscode/

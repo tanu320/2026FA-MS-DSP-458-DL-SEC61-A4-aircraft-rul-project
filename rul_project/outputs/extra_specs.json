@@ -1,0 +1,14 @@
+{
+  "CNN-LSTM-last+2conv": {
+    "architecture": "cnn_lstm",
+    "pool": "last",
+    "conv_layers": 2,
+    "features": "all"
+  },
+  "CNN-LSTM-last+sensors": {
+    "architecture": "cnn_lstm",
+    "pool": "last",
+    "conv_layers": 1,
+    "features": "sensors"
+  }
+}
